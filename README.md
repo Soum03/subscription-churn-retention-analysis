@@ -22,7 +22,7 @@ An end-to-end analytics project on a **synthetic** subscription dataset (15,000 
 ## Dashboard
 Page previews are in `dashboard/screenshots/`. The Power BI data is `dashboard/Churn_PowerBI_Data_Pack.xlsx` and the build steps (with DAX) are in `dashboard/Power_BI_Build_Guide.docx`.
 
-![Overview](dashboard/screenshots/preview_page1_overview.png)
+![Overview](dashboard/overview.png)
 
 ## Data
 - `data/raw/` original synthetic file. 
